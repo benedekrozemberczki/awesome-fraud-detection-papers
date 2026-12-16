@@ -32,6 +32,11 @@ A curated list of fraud detection papers from the following conferences:
 
 Similar collections about [graph classification](https://github.com/benedekrozemberczki/awesome-graph-classification), [classification/regression tree](https://github.com/benedekrozemberczki/awesome-decision-tree-papers), [gradient boosting](https://github.com/benedekrozemberczki/awesome-gradient-boosting-papers), [Monte Carlo tree search](https://github.com/benedekrozemberczki/awesome-monte-carlo-tree-search-papers), and [community detection](https://github.com/benedekrozemberczki/awesome-community-detection) papers with implementations.
 
+## 2026
+- **Fraud is not just rarity: A causal prototype attention approach to realistic synthetic oversampling (Knowledge-Based Systems 2026)**
+  - Claudio Giusti, Luca Guarnera, Mirko Casu, Sebastiano Battiato
+  - [[Paper]](https://doi.org/10.1016/j.knosys.2026.116594) [[Code]](https://github.com/claudiunderthehood/VAEGAN-CPAC)
+
 ## 2025
 - **Global Attribute-Association Pattern Aggregation for Graph Fraud Detection (AAAI 2025)**
   - Mingjiang Duan, Da He, Tongya Zheng, Lingxiang Jia, Mingli Song, Xinyu Wang, Zunlei Feng
